@@ -4,6 +4,10 @@
 // ספריות נדרשות ל-ESP8266
 #include <ESP8266WiFi.h>
 
+// פרטי רשת ה-WiFi של השרת – חייבים להיות זהים ל-ssid ו-password ב-Server/config.h
+#define WIFI_SSID "EscapeRoom-AP"
+#define WIFI_PASSWORD "CHANGE_ME"
+
 // הגדרת פינים לחיבור החומרה
 #define LIGHT_PIN D1 // פין לחיבור נורת תאורה
 #define FAN_PIN D2 // פין לחיבור מאוורר
