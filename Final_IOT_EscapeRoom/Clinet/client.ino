@@ -20,7 +20,7 @@ void setup() {
 
     // התחברות ל-WiFi
     WiFi.mode(WIFI_STA); // מצב תחנת WiFi
-    WiFi.begin("NartRamadan", "CHANGE_ME");
+    WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
     
     // מחכה לחיבור לרשת
     while (WiFi.status() != WL_CONNECTED) {
