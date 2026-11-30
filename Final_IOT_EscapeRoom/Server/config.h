@@ -13,8 +13,8 @@
 #define LOCKING_PIN D4  // פין שמחובר למנעול האלקטרוני
 
 // הגדרת שם וסיסמה לרשת ה-WiFi
-const char* ssid = "NartRamadan"; // שם הרשת
-const char* password = "CHANGE_ME"; // סיסמה לרשת
+const char* ssid = "EscapeRoom-AP"; // שם הרשת – לשנות לפני העלאה ללוח
+const char* password = "CHANGE_ME"; // סיסמה לרשת (8 תווים לפחות) – לשנות לפני העלאה ללוח
 
 // הגדרת כתובת IP לשרת
 IPAddress apIP(12, 34, 56, 78); // כתובת IP סטטית לשרת
